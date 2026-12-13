@@ -10,7 +10,7 @@
 ## My Projects:
 | Project Name | Description | Link | Stars |
 | -------- | ------- | ------- | ------- |
-| RETCON4 | GUI manager for running games with multiplayer over any LAN, using offline emulators |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/Flow?style=social) |
+| RETCON4 | GUI manager for running games with multiplayer over any LAN, using offline emulators |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/RETCON4?style=social) |
 | Scratch++ | Scratch mod that transpiles back to vanilla  |  [Linkie](https://github.com/ZXMushroom63/scratch-gui) | ![](https://img.shields.io/github/stars/ZXMushroom63/scratch-gui?style=social) |
 | Flow | nodegraph calculator |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/Flow?style=social) |
 | EaglerForgeInjector | Modding API patching tool for Eaglercraft builds (TeaVM 0.9.2) | [Linkie](https://github.com/eaglerforge/EaglerForgeInjector/) | ![](https://img.shields.io/github/stars/EaglerForge/EaglerForgeInjector?style=social) |
