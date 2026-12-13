@@ -10,12 +10,13 @@
 ## My Projects:
 | Project Name | Description | Link | Stars |
 | -------- | ------- | ------- | ------- |
+| RETCON4 | GUI manager for running games with multiplayer over any LAN, using offline emulators |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/Flow?style=social) |
 | Scratch++ | Scratch mod that transpiles back to vanilla  |  [Linkie](https://github.com/ZXMushroom63/scratch-gui) | ![](https://img.shields.io/github/stars/ZXMushroom63/scratch-gui?style=social) |
-| Flow | Cracked AF node-based calculator that I unironically use |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/Flow?style=social) |
+| Flow | nodegraph calculator |  [Linkie](https://github.com/ZXMushroom63/Flow) | ![](https://img.shields.io/github/stars/ZXMushroom63/Flow?style=social) |
 | EaglerForgeInjector | Modding API patching tool for Eaglercraft builds (TeaVM 0.9.2) | [Linkie](https://github.com/eaglerforge/EaglerForgeInjector/) | ![](https://img.shields.io/github/stars/EaglerForge/EaglerForgeInjector?style=social) |
 | useful-notebook | Notebook web-app I made to make myself more (somewhat) organised |  [Linkie](https://github.com/ZXMushroom63/useful-notebook) | ![](https://img.shields.io/github/stars/ZXMushroom63/useful-notebook?style=social) |
 | ReferenceToPlaneTools | Handy blender addon for working with images (drag n drop, etc) |  [Linkie](https://github.com/ZXMushroom63/ReferenceToPlaneTools) | ![](https://img.shields.io/github/stars/ZXMushroom63/ReferenceToPlaneTools?style=social) |
-| SYNTHETIC Audio (rlly cool i promise) | Web based DAW |  [Linkie](https://github.com/ZXMushroom63/synthetic-audio) | ![](https://img.shields.io/github/stars/ZXMushroom63/synthetic-audio?style=social) |
+| SYNTHETIC Audio | Web based DAW I built from first principles while learning music theory |  [Linkie](https://github.com/ZXMushroom63/synthetic-audio) | ![](https://img.shields.io/github/stars/ZXMushroom63/synthetic-audio?style=social) |
 
 -------
 ## Experience:
